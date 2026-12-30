@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070921">
+  <meta name="color-scheme" content="dark">
+  <title>Кто ты из Озимандии? — Тест</title>
+  <link rel="icon" href="star.svg">
+  <link rel="preload" as="fetch" href="velvet.mp3" crossorigin="anonymous">
+  <link rel="preload" as="image" href="cards/back.webp">
+  <link rel="preload" as="font" type="font/ttf" href="fonts/Jost_400Regular.ttf" crossorigin>
+  <link rel="stylesheet" href="orbit.css">
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <header id="mast">
+    <button id="shelf" type="button" class="quiet" onclick="gallery()" aria-label="Коллекция карт">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="12" height="17" rx="1.8"/><path d="m6 5-2.5.6q-1.6.4-1.2 2L5 20q.3 1.7 2 1.3l1.5-.3"/><path d="m15 7-1 3.4-3 1.1 3 1.1 1 3.4 1-3.4 3-1.1-3-1.1Z" fill="currentColor" stroke="none"/></svg>
+      <span>Коллекция</span>
+    </button>
+    <div class="brand"><img src="wordmark.svg" alt="Озимандия" width="195" height="34"></div>
+    <div id="actions"><button id="sound" class="quiet" type="button" aria-label="Звук"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="waves" d="M16 9q3 3 0 6M19 6q6 6 0 12"/><path class="mute" d="M16 10l5 5m0-5-5 5"/></svg></button><button id="topAction" type="button" class="quiet" aria-label="Пройти тест" onclick="toQuiz()"></button></div>
+  </header>
+  <main></main>
+  <dialog aria-label="Коллекция Озимандии"></dialog>
+  <div id="notice" role="status" aria-live="polite"></div>
+  <script src="data.js"></script>
+  <script src="profiles.js"></script>
+  <script src="quiz.js"></script>
+  <script src="sky.js"></script>
+  <script src="sound.js"></script>
+  <script src="orbit.js"></script>
+</body>
+</html>
